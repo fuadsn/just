@@ -5868,6 +5868,11 @@ and checking the program's stdout, stderr, and exit code.
    [cargo-watch](https://github.com/watchexec/cargo-watch) with `cargo install
    cargo-watch` and running `just watch test`.
 
+   Some recipes, including `just test` and `just build-book`, use
+   [cargo-limit](https://github.com/cargo-limit/cargo-limit) subcommands such
+   as `cargo ltest` and `cargo lrun`. Install them with `cargo install
+   --locked cargo-limit` before running those recipes.
+
 4. Add a failing test for your feature. Most of the time this will be an
    integration test which exercises the feature end-to-end. Look for an
    appropriate file to put the test in
